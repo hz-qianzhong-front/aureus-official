@@ -1,0 +1,18 @@
+.news-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    800px circle at var(--mouse-x, 1000px) var(--mouse-y, 1000px),
+    rgba(59, 130, 246, 0.1),
+    transparent 40%
+  );
+  transition: opacity 0.5s;
+}
+.news-card:hover::before {
+  opacity: 1;
+}
